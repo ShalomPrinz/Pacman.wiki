@@ -9,6 +9,8 @@ Represents the default initial direction for all creatures in the game. Its valu
 This Board contains all the moving creatures in the game, and Null creatures for static Creatures.
 ### Board botBoard
 This Board contains all the static creatures in the game, and Null creatures for eaten points / moving creatures / empty spot.
+### int score
+Holds the game score.
 
 # Public Methods
 ## Constructors
@@ -17,12 +19,16 @@ Calls Game(final String[] b) with null string array.
 ### Game(final String[] b)
 Initializes gameOn variable, and both boards - top and bottom, and limits them to the appropriate creatures.
 ## Getters
-### Location getNextLocation(MovingCreature mC, Direction d)
+### int getScore()
+Returns current game score.
+### Location getNextLocation(Location movingCreatureLocation, Direction d)
 Returns the next location of the given moving creature, for the given direction.
 ### Creature getCreatureAt(Location l)
 Returns the creature in the given location. Although there are two boards in each game, the boards never contradict each other. There is only one appropriate creature for each location.
 ## Setters
-### void set(Location current, Location next, MovingCreature mC)
+### void setScore(int score)
+Sets the game score to the given score.
+### void set(MovingCreature mC)
 Moves the given moving creature from it's location to where it should go next.
 ## General
 ### void stopGame()
