@@ -1,14 +1,14 @@
 # Variables
 ## private
 ### Creature[][] board
-Two dimensional board of creatures
+Two dimensional board of creatures.
 ### int ghostsNumber
-Number of ghosts on this board
+Number of ghosts on this board.
 
 # Public Methods
 ## Constructors
 ### void Board()
-Calls Board(String[]) with null string array
+Calls Board(String[]) with null string array.
 ### void Board(String[])
 Initializes ghostsNumber variable.
 Sets board by string array. For a regular array, every element represents a board line.
