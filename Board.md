@@ -4,6 +4,8 @@
 Two dimensional board of creatures.
 ### int ghostsNumber
 Number of ghosts on this board.
+### Vector<MovingCreature> movingCreatures
+This vector holds all moving creatures on this board.
 
 # Public Methods
 ## Constructors
@@ -22,6 +24,8 @@ Returns the creature in the specified Location.
 Returns board lines number for 'X' and columns number for any other char.
 ### int getGhostNum()
 Returns ghosts number on this board.
+### MovingCreature[] getMovingCreatures()
+Returns an array made from the movingCreatures vector.
 ## Setters
 ### void set(Location l, Creature c)
 Sets the specified location in the board to the specified creature.
@@ -41,4 +45,4 @@ Sets board by string array.
 ### Creature StringToCreature(String st)
 Returns the appropriate creature for the given string. "W" = wall, "-" = point, "P" = pacman, "G" = ghost. Any other given string will return (new) Null creature.
 ### void initialize(Location l, Creature c)
-Sets the specified location in the board to the specified creature.
+Sets the specified location in the board to the specified creature. If the given creature is moving creature, it will be added to the movingCreatures vector.
